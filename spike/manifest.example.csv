@@ -1,0 +1,4 @@
+file,phrase_id,speaker,speaker_type,human_label
+islambek_TH-01.m4a,TH-01,islambek,native,good
+anna_TH-01.m4a,TH-01,anna,learner,acceptable
+anna_GR-04.m4a,GR-04,anna,learner,wrong

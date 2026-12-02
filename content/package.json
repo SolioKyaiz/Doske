@@ -1,0 +1,11 @@
+{
+  "name": "@doske/content",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "validate": "tsx scripts/validate.ts"
+  },
+  "dependencies": {
+    "@doske/shared": "*"
+  }
+}

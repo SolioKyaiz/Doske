@@ -1,0 +1,23 @@
+{
+  "name": "doske",
+  "private": true,
+  "description": "Doske: learn everyday Kyrgyz, with the culture built in.",
+  "workspaces": ["shared", "content", "spike"],
+  "scripts": {
+    "test": "vitest run",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "content:validate": "npm run validate -w content",
+    "spike:score": "npm run score -w spike --",
+    "test:db": "./scripts/test-db.sh"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "csv-parse": "^5.6.0",
+    "tsx": "^4.19.0",
+    "typescript": "^5.7.0",
+    "vitest": "^3.0.0"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}

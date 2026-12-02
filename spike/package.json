@@ -1,0 +1,1 @@
+{"name":"@doske/spike","private":true,"type":"module","scripts":{"score":"tsx score-recordings.ts"},"dependencies":{"@doske/shared":"*"}}

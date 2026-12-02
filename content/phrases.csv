@@ -1,0 +1,28 @@
+ID,Situation,Kyrgyz,Latin,English,Formality,Talking to,Family,Syllables,Usage note,Culture note,Answers (IDs),Audio,Status
+GR-01,Greetings,Салам!,Salam!,Hi!,casual,anyone,,са-лам,Between friends and peers,Too casual for elders; use Саламатсызбы,,,Draft
+GR-02,Greetings,Саламатсыңбы!,Salamatsyngby!,"Hello! (lit. ""Are you well?"")",casual,one person,salamatsyzby,са-ла-мат-сың-бы,,,,,Draft
+GR-03,Greetings,Саламатсыңарбы!,Salamatsyngarby!,"Hello, everyone!",casual,a group,salamatsyzby,са-ла-мат-сы-ңар-бы,To a group of friends,,,,Needs check
+GR-04,Greetings,Саламатсызбы!,Salamatsyzby!,Hello! (polite),formal,one person,salamatsyzby,са-ла-мат-сыз-бы,"To elders, in-laws and strangers",The younger person greets first,,,Draft
+GR-05,Greetings,Саламатсыздарбы!,Salamatsyzdarby!,"Hello, everyone! (polite)",formal,a group,salamatsyzby,са-ла-мат-сыз-дар-бы,To a group of elders or strangers,Added by Claude to complete the set; please confirm,,,Needs check
+GR-06,Greetings,Кандайсың?,Kandaysyng?,How are you?,casual,one person,kandaysyz,кан-дай-сың,,,,,Draft
+GR-07,Greetings,Кандайсыз?,Kandaysyz?,How are you? (polite),formal,one person,kandaysyz,кан-дай-сыз,,,,,Draft
+GR-08,Greetings,Сиздин ишиңиз кандай?,Sizdin ishingiz kanday?,How is your work going?,formal,one person,,сиз-дин и-ши-ңиз кан-дай,Polite small talk,,,,Draft
+GR-09,Greetings,Ден соолугуңуз кандай?,Den soolugunguz kanday?,How is your health?,formal,one person,,ден соо-лу-гу-ңуз кан-дай,,"A caring question, common with elders",,,Draft
+GR-10,Greetings,Жакшысыңбы?,Jakshysyngby?,Are you doing well?,casual,one person,jakshysyzby,жак-шы-сың-бы,,,,,Draft
+GR-11,Greetings,Жакшысызбы?,Jakshysyzby?,Are you doing well? (polite),formal,one person,jakshysyzby,жак-шы-сыз-бы,,,,,Draft
+IN-01,Introductions,Сенин атың ким?,Senin atyng kim?,What's your name?,casual,one person,atyngyz,се-нин а-тың ким,,,,,Draft
+IN-02,Introductions,Сиздин атыңыз ким?,Sizdin atyngyz kim?,What's your name? (polite),formal,one person,atyngyz,сиз-дин а-ты-ңыз ким,,,,,Draft
+BY-01,Goodbyes,Көрүшкөнчө!,Körüshkönchö!,See you!,casual,anyone,,кө-рүш-көн-чө,,,,,Draft
+BY-02,Goodbyes,Саламатта бар,Salamatta bar,"Take care (lit. ""go in good health"")",casual,one person,salamatta-bar,са-ла-мат-та бар,Said to the person who is leaving,,,,Draft
+BY-03,Goodbyes,Саламатта барыңыз,Salamatta baryngyz,Take care (polite),formal,one person,salamatta-bar,са-ла-мат-та ба-ры-ңыз,Said to the person who is leaving,,,,Draft
+BY-04,Goodbyes,Саламатта баргыла,Salamatta bargyla,"Take care, everyone",casual,a group,salamatta-bar,са-ла-мат-та бар-гы-ла,Said to the people who are leaving,,,,Draft
+BY-05,Goodbyes,Саламатта барыңыздар,Salamatta baryngyzdar,"Take care, everyone (polite)",formal,a group,salamatta-bar,са-ла-мат-та ба-ры-ңыз-дар,Said to the people who are leaving,,,,Draft
+BY-06,Goodbyes,Жакшы бар,Jakshy bar,"Goodbye (lit. ""go well"")",casual,one person,jakshy-bar,жак-шы бар,Said to the person who is leaving,,,,Draft
+BY-07,Goodbyes,Жакшы барыңыз,Jakshy baryngyz,Goodbye (polite),formal,one person,jakshy-bar,жак-шы ба-ры-ңыз,Said to the person who is leaving,,,,Draft
+BY-08,Goodbyes,Жакшы баргыла,Jakshy bargyla,"Goodbye, everyone",casual,a group,jakshy-bar,жак-шы бар-гы-ла,Said to the people who are leaving,,,,Draft
+BY-09,Goodbyes,Жакшы барыңыздар,Jakshy baryngyzdar,"Goodbye, everyone (polite)",formal,a group,jakshy-bar,жак-шы ба-ры-ңыз-дар,Said to the people who are leaving,,,,Draft
+TH-01,Thanks,Рахмат,Rakhmat,Thank you,neutral,anyone,,рах-мат,,,TH-03,,Draft
+TH-02,Thanks,Чоң рахмат,Chong rakhmat,"Thank you very much (lit. ""big thanks"")",neutral,anyone,,чоң рах-мат,,,TH-03,,Draft
+TH-03,Thanks,Эчтеке эмес,Echteke emes,"You're welcome (lit. ""it's nothing"")",neutral,anyone,,эч-те-ке э-мес,The reply to thanks,,,,Draft
+BZ-01,Bazaar,Бул канча турат?,Bul kancha turat?,How much is this?,neutral,anyone,,бул кан-ча ту-рат,,,,,Draft
+GA-01,Getting around,Даараткана кайда?,Daaratkana kayda?,Where's the toilet?,neutral,anyone,,даа-рат-ка-на кай-да,,,,,Draft

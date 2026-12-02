@@ -1,0 +1,15 @@
+node_modules/
+.env
+.env.*
+!.env.example
+
+# Voice recordings and results from the speech test are personal data: never commit them.
+spike/recordings/
+spike/results/
+spike/manifest.csv
+
+# Supabase local state
+supabase/.temp/
+supabase/.branches/
+
+.DS_Store
